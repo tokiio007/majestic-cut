@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Majestic Cut</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    :root { --bg-dark: #0f0f0f; }
+    .admin-container { max-width: 900px; margin: 6rem auto 3rem; padding: 1rem; }
+    .admin-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+    table { width: 100%; border-collapse: collapse; background: var(--bg-card); border-radius: 8px; overflow: hidden; }
+    th, td { padding: 1rem; text-align: left; border-bottom: 1px solid #222; }
+    th { background: #151515; color: var(--accent); font-weight: 600; }
+    .btn-del { background: #c0392b; color: #fff; border: none; padding: 0.5rem 0.8rem; border-radius: 4px; cursor: pointer; }
+    .btn-del:hover { background: #a93226; }
+    .empty { text-align: center; color: #777; padding: 2rem; }
+  </style>
+</head>
+<body>
+  <nav id="navbar" class="scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">MAJESTIC<span class="accent">ADMIN</span></a>
+      <a href="index.html" class="btn btn-primary">Kembali ke Beranda</a>
+    </div>
+  </nav>
+
+  <div class="admin-container">
+    <div class="admin-header">
+      <h2>Daftar Booking</h2>
+      <button id="clearAll" class="btn btn-primary">Hapus Semua</button>
+    </div>
+    <table id="bookingTable">
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>Telepon</th>
+          <th>Layanan</th>
+          <th>Jadwal</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

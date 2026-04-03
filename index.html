@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAJESTIC CUT | Barber Shop Premium</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="spinner"></div>
+    <p class="loader-text">MEMPERSIAPKAN PENGALAMAN ANDA...</p>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">MAJESTIC<span class="accent">CUT</span></a>
+      <button class="menu-toggle" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#services">Layanan</a></li>
+        <li><a href="#gallery">Galeri</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+ <!-- Hero -->
+<header id="home" class="hero">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <p class="hero-badge">✦ BARBER SHOP PREMIUM ✦</p>
+    <h1 class="hero-title">Upgrade Penampilan Anda <span class="accent">Hari Ini</span></h1>
+    <p class="hero-subtitle">Potongan presisi. Gaya modern. Perawatan pria berkualitas.<br>Experience the art of grooming.</p>
+    <div class="hero-buttons">
+      <a href="#booking" class="btn btn-primary">
+        <i class="fas fa-calendar-check"></i> Booking Sekarang
+      </a>
+      <a href="#services" class="btn btn-outline">
+        <i class="fas fa-play-circle"></i> Lihat Layanan
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-number">5000+</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">10+</span>
+        <span class="stat-label">Tahun Pengalaman</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">15</span>
+        <span class="stat-label">Master Barbers</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title">Layanan <span class="accent">Premium</span></h2>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <i class="fas fa-cut service-icon"></i>
+          <h3>Potong Rambut</h3>
+          <p>Konsultasi gaya, cuci kepala, potongan presisi, dan styling akhir.</p>
+          <span class="price">Rp 85.000</span>
+        </div>
+        <div class="service-card reveal">
+          <i class="fas fa-user-tie service-icon"></i>
+          <h3>Perawatan Jenggot</h3>
+          <p>Trim, shaping, dan hot towel treatment untuk tampilan maskulin.</p>
+          <span class="price">Rp 45.000</span>
+        </div>
+        <div class="service-card reveal">
+          <i class="fas fa-wind service-icon"></i>
+          <h3>Styling & Grooming</h3>
+          <p>Produk premium, blow-dry, dan finishing sesuai struktur wajah.</p>
+          <span class="price">Rp 60.000</span>
+        </div>
+        <div class="service-card reveal">
+          <i class="fas fa-crown service-icon"></i>
+          <h3>Paket Sultan</h3>
+          <p>Potong + Jenggot + Hot Towel + Face Mask + Massage singkat.</p>
+          <span class="price">Rp 150.000</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section bg-darker">
+    <div class="container">
+      <h2 class="section-title">Galeri <span class="accent">Karya</span></h2>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1503951914209-98c22f046c79?auto=format&fit=crop&w=600&q=80" alt="Haircut 1"></div>
+        <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137d972?auto=format&fit=crop&w=600&q=80" alt="Haircut 2"></div>
+        <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80" alt="Haircut 3"></div>
+        <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1605497788044-5a900c841165?auto=format&fit=crop&w=600&q=80" alt="Haircut 4"></div>
+        <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1593702295094-aea922769178?auto=format&fit=crop&w=600&q=80" alt="Haircut 5"></div>
+        <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80" alt="Haircut 6"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section id="booking" class="section">
+    <div class="container booking-wrapper">
+      <div class="booking-info reveal">
+        <h2 class="section-title">Reservasi <span class="accent">Mudah</span></h2>
+        <p>Pilih jadwal & layanan favorit Anda. Kami akan konfirmasi via WhatsApp/Telepon.</p>
+        <ul class="booking-perks">
+          <li><i class="fas fa-check"></i> Barber berpengalaman 5+ tahun</li>
+          <li><i class="fas fa-check"></i> Produk perawatan premium</li>
+          <li><i class="fas fa-check"></i> Jadwal fleksibel & tepat waktu</li>
+        </ul>
+      </div>
+      <form id="bookingForm" class="booking-form reveal">
+        <div class="form-group">
+          <label for="name">Nama Lengkap</label>
+          <input type="text" id="name" name="name" required placeholder="Contoh: Andi Pratama">
+        </div>
+        <div class="form-group">
+          <label for="phone">Nomor Telepon</label>
+          <input type="tel" id="phone" name="phone" required placeholder="08xxxxxxxxxx" pattern="[0-9]{10,13}">
+        </div>
+        <div class="form-group">
+          <label for="service">Layanan</label>
+          <select id="service" name="service" required>
+            <option value="">Pilih Layanan</option>
+            <option value="Potong Rambut">Potong Rambut</option>
+            <option value="Perawatan Jenggot">Perawatan Jenggot</option>
+            <option value="Styling & Grooming">Styling & Grooming</option>
+            <option value="Paket Sultan">Paket Sultan</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Tanggal</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+          <div class="form-group">
+            <label for="time">Waktu</label>
+            <select id="time" name="time" required>
+              <option value="">Pilih Jam</option>
+              <option value="09:00">09:00</option>
+              <option value="10:00">10:00</option>
+              <option value="11:00">11:00</option>
+              <option value="13:00">13:00</option>
+              <option value="14:00">14:00</option>
+              <option value="15:00">15:00</option>
+              <option value="16:00">16:00</option>
+              <option value="17:00">17:00</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Konfirmasi Booking</button>
+        <div id="bookingMessage" class="message-box"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section bg-darker">
+    <div class="container">
+      <h2 class="section-title">Kata <span class="accent">Mereka</span></h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Hasil potongan rapi banget, barber-nya sabar ngasih saran gaya sesuai bentuk wajah. Recommended!"</p>
+          <h4>Rizky A.</h4>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Suasana nyaman, pelayanan cepat, dan yang penting hasilnya selalu sesuai ekspektasi. Sudah jadi langganan."</p>
+          <h4>Dimas P.</h4>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Booking online gampang, tidak perlu antri. Paket Sultan-nya worth it banget. Hot towel-nya bikin relax."</p>
+          <h4>Fajar S.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <h2 class="section-title">Lokasi & <span class="accent">Kontak</span></h2>
+        <p><i class="fas fa-map-marker-alt"></i> Jl. Sudirman No. 42, Jakarta Selatan</p>
+        <p><i class="fas fa-phone"></i> +62 812-3456-7890</p>
+        <p><i class="fas fa-clock"></i> Senin - Sabtu: 09.00 - 18.00</p>
+        <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-whatsapp">
+          <i class="fab fa-whatsapp"></i> Chat WhatsApp
+        </a>
+      </div>
+      <div class="map-container reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521088510005!2d106.804895!3d-6.200000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f19d2d5e3d7f%3A0x5c3f0e3f0e3f0e3f!2sJakarta!5e0!3m2!1sid!2sid!4v1600000000000" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-brand">MAJESTIC<span class="accent">CUT</span></div>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+      </div>
+      <p>&copy; <span id="year"></span> Majestic Cut. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
